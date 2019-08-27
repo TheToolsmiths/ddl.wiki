@@ -56,4 +56,7 @@ The Future of Scene Description on ‘God of War’
 - website https://en.wikipedia.org/wiki/General_Inter-ORB_Protocol 
 
 ### sbe
-- website https://github.com/real-logic/simple-binary-encoding/wiki/FIX-SBE-XML-Primer 
+- website https://github.com/real-logic/simple-binary-encoding/wiki/FIX-SBE-XML-Primer
+
+### GraphQL
+- website https://graphql.org/learn/schema/
